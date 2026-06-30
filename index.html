@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sanjay Singh — Senior Java Engineer</title>
+  <meta name="description" content="Sanjay Singh — Senior Java Engineer at JPMorgan Chase & Co. Building resilient, high-performance backend systems with Java & Spring Boot." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <nav class="nav__links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#contact" class="nav__cta">Contact</a>
+      </nav>
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="container hero__inner">
+        <p class="hero__eyebrow">Sanjay Singh — Bengaluru, India</p>
+        <h1 class="hero__name">Backend engineer who likes making systems fast, reliable, and simple.</h1>
+        <p class="hero__desc">
+          Currently building things at <strong>JPMorgan Chase &amp; Co.</strong>. I spend most of my
+          time with Java, Spring Boot, and distributed systems. I enjoy clean code, good
+          observability, and deployments that don't wake people up at 2am.
+        </p>
+        <div class="hero__actions">
+          <a href="#contact" class="btn btn--primary">Say hello</a>
+          <a href="#experience" class="btn btn--ghost">See what I've done</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="container">
+        <h2 class="section__title">About</h2>
+        <div class="about">
+          <p class="about__lead">
+            I’m a software engineer who enjoys turning messy backend problems into clean,
+            maintainable systems.
+          </p>
+          <p>
+            Right now I’m at <strong>JPMorgan Chase</strong>, owning services end-to-end — from
+            design and development to testing and production. Before that, I worked at
+            <strong>Quinstreet</strong> and <strong>Accenture</strong>, where I shipped features,
+            migrated monoliths, and built dashboards that helped teams sleep better at night.
+          </p>
+          <p>
+            Outside of work, I like exploring machine learning side projects, solving problems,
+            and keeping my code simpler than it has to be.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="section section--alt" id="experience">
+      <div class="container">
+        <h2 class="section__title">Experience</h2>
+        <div class="timeline">
+
+          <article class="job">
+            <div class="job__head">
+              <div>
+                <h3 class="job__role">Senior Java Engineer</h3>
+                <p class="job__company">JPMorgan Chase &amp; Co.</p>
+              </div>
+              <span class="job__meta">Jul 2025 — Present</span>
+            </div>
+            <ul class="job__points">
+              <li>Cut API response time from <strong>250ms to 30ms</strong> with JMeter profiling, query tuning, and indexing.</li>
+              <li>Kept services healthy with <strong>80%+ unit test coverage</strong> and clean SONAR hygiene.</li>
+              <li>Owned the <strong>token-vault service</strong> from design through testing, handling edge cases and production readiness.</li>
+              <li>Led a <strong>zero-downtime deployment</strong> across multiple teams.</li>
+              <li>Built Token Inquiry and Update CPID features while working directly with product and stakeholders.</li>
+              <li>Made production easier to debug with better Splunk dashboards and alerts.</li>
+              <li>Simplified API designs by removing unnecessary flags and cleaning up request structures.</li>
+              <li>Handled service handovers and sprint planning so the team could move smoothly.</li>
+            </ul>
+          </article>
+
+          <article class="job">
+            <div class="job__head">
+              <div>
+                <h3 class="job__role">Java Developer</h3>
+                <p class="job__company">Quinstreet</p>
+              </div>
+              <span class="job__meta">Aug 2024 — Jul 2025</span>
+            </div>
+            <ul class="job__points">
+              <li>Migrated the legacy <strong>Agent Portal</strong> to microservices, keeping third-party integrations running smoothly.</li>
+              <li>Designed core flows with fallbacks and garden paths so the system stayed reliable.</li>
+              <li>Hit <strong>99.8% uptime</strong>, dropping downtime from hours to about 20 minutes a week.</li>
+            </ul>
+          </article>
+
+          <article class="job">
+            <div class="job__head">
+              <div>
+                <h3 class="job__role">Full Stack Engineering Analyst</h3>
+                <p class="job__company">Accenture</p>
+              </div>
+              <span class="job__meta">Aug 2021 — May 2024</span>
+            </div>
+            <ul class="job__points">
+              <li>Delivered <strong>24 major requirements</strong> with Java, Spring Boot, and SQL, improving latency and UX.</li>
+              <li>Automated deal assignment using real-time bandwidth analysis, saving <strong>10 hours of manual work</strong> every week.</li>
+              <li>Built a crisis dashboard with Spring Boot Actuator, Prometheus, and Grafana.</li>
+              <li>Implemented 13 requirements and RESTful APIs, reducing the backlog by <strong>20%</strong>.</li>
+            </ul>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects">
+      <div class="container">
+        <h2 class="section__title">Projects</h2>
+        <div class="cards">
+
+          <article class="card">
+            <div class="card__top">
+              <span class="card__tag">ML</span>
+              <span class="card__date">Jan 2021</span>
+            </div>
+            <h3 class="card__title">IPL Score Predictor</h3>
+            <p class="card__desc">
+              Predicted first-innings scores using historical IPL data and regression, deployed on
+              Heroku with Flask.
+            </p>
+            <ul class="card__tags">
+              <li>Flask</li><li>Python</li><li>Pandas</li><li>Scikit-learn</li><li>TensorFlow</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="card__top">
+              <span class="card__tag">DL</span>
+              <span class="card__date">Aug 2020</span>
+            </div>
+            <h3 class="card__title">Driver Drowsiness Detection</h3>
+            <p class="card__desc">
+              Real-time drowsiness detection using facial landmarks and deep learning.
+            </p>
+            <ul class="card__tags">
+              <li>Python</li><li>OpenCV</li><li>TensorFlow</li><li>Keras</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="card__top">
+              <span class="card__tag">Paper</span>
+              <span class="card__date">Mar 2021</span>
+            </div>
+            <h3 class="card__title">Fitness Buddy Recommender</h3>
+            <p class="card__desc">
+              Published in IJAR — a social platform that recommends workout buddies based on
+              personality and profile analysis.
+            </p>
+            <ul class="card__tags">
+              <li>Recommender Systems</li><li>IJAR</li>
+            </ul>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section section--alt" id="skills">
+      <div class="container">
+        <h2 class="section__title">Skills &amp; Certs</h2>
+        <div class="skills">
+          <div class="skills__group">
+            <h3>Tech I work with</h3>
+            <ul class="chips">
+              <li>Java</li><li>Spring Boot</li><li>SQL</li><li>JavaScript</li>
+              <li>Python</li><li>REST APIs</li><li>Microservices</li><li>System Design</li>
+              <li>Splunk</li><li>Grafana</li><li>Prometheus</li><li>JMeter</li>
+            </ul>
+          </div>
+          <div class="skills__group">
+            <h3>Certifications</h3>
+            <ul class="chips chips--list">
+              <li>AZ-900 Microsoft Azure Fundamentals</li>
+              <li>End-to-End Machine Learning with TensorFlow on GCP — Coursera</li>
+            </ul>
+            <h3 class="achieve__title">Achievements</h3>
+            <ul class="chips chips--list">
+              <li>High Performer Pinnacle Award — FY24 Q1</li>
+              <li>Event Manager Head — Student Association of IT (2019–20)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section class="section" id="education">
+      <div class="container">
+        <h2 class="section__title">Education</h2>
+        <div class="edu">
+          <div class="edu__item">
+            <div class="edu__head">
+              <h3>B.E. in Information Technology</h3>
+              <span class="edu__score">8.19 / 10</span>
+            </div>
+            <p class="edu__inst">R.M.D Sinhgad School of Engineering, Pune · SPPU · 2021</p>
+          </div>
+          <div class="edu__item">
+            <div class="edu__head">
+              <h3>Class XII (CBSE)</h3>
+              <span class="edu__score">85.40%</span>
+            </div>
+            <p class="edu__inst">BSF Senior Secondary School, Jammu · 2017</p>
+          </div>
+          <div class="edu__item">
+            <div class="edu__head">
+              <h3>Class X (CBSE)</h3>
+              <span class="edu__score">9.2 / 10</span>
+            </div>
+            <p class="edu__inst">BSF Senior Secondary School, Jammu · 2015</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section--contact" id="contact">
+      <div class="container contact">
+        <h2 class="contact__title">Let's talk</h2>
+        <p class="contact__desc">
+          Whether it's a new opportunity, an interesting project, or just tech chat — my inbox is open.
+        </p>
+        <a href="mailto:sanjaysodha2607@gmail.com" class="btn btn--primary btn--lg">Say hello</a>
+        <div class="contact__links">
+          <a href="mailto:sanjaysodha2607@gmail.com">sanjaysodha2607@gmail.com</a>
+          <a href="tel:+918329839354">+91 8329839354</a>
+          <a href="https://www.linkedin.com/in/sanjaysde/" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>Built by Sanjay Singh &copy; <span id="year"></span></p>
+      <div class="footer__socials">
+        <a href="https://www.linkedin.com/in/sanjaysde/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://leetcode.com/" target="_blank" rel="noopener">LeetCode</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
